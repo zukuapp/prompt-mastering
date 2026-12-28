@@ -1,6 +1,6 @@
-# 실습 27편
+# 실습 28편
 
-[시작하기](README.md) · [짧은 요청 379개](cards/index.md)
+[시작하기](README.md) · [짧은 요청 380개](cards/index.md)
 
 원하는 한 편을 열고 첫 요청만 먼저 보내세요. 결과를 확인한 다음 후속 요청을 골라 쓰세요.
 
@@ -38,6 +38,7 @@
 - [여러 에이전트의 결과를 한 가지 규칙으로 합치기](lessons/tools/agent-collaboration.md)
 - [대표 이미지와 게임 소품의 인상을 맞추는 법](lessons/tools/art-direction.md)
 - [대화에서 확인 질문과 진행 메시지를 나누는 법](lessons/tools/conversation-messages.md)
+- [게임 파일을 만들고 내가 받은 버전으로 확인하기](lessons/tools/game-cli.md)
 - [반복하는 판단을 재사용 가능한 스킬로 만들기](lessons/tools/skill-design.md)
 - [짧은 효과음과 무음 피드백을 함께 설계하기](lessons/tools/sound-and-silence.md)
 - [작업 지시를 검증 가능한 문장으로 쓰기](lessons/tools/task-brief.md)

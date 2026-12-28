@@ -1,13 +1,13 @@
-# 바로 써 볼 게임 제작 요청 379개
+# 바로 써 볼 게임 제작 요청 380개
 
-[처음으로](../README.md) · [실습 27편](../lessons.md) · [좋은 요청을 판단하는 법](../guide.md)
+[처음으로](../README.md) · [실습 28편](../lessons.md) · [좋은 요청을 판단하는 법](../guide.md)
 
 각 제목 아래 첫 요청을 복사하세요. 실제 작업 자료는 공개해도 되는 작은 예시로 바꿔 넣으세요. 각 페이지 첫머리에 결과를 확인할 질문과 다시 요청하는 문장이 있습니다.
 
 | 주제 | 분야 | 예시 |
 | --- | --- | ---: |
 | [첫 게임과 제작 기본기](start.md) | Getting started | 12 |
-| [ZUKU에 올리기와 접근성](publish.md) | ZUKU integration | 4 |
+| [ZUKU에 올리기와 접근성](publish.md) | ZUKU integration | 5 |
 | [점프 거리·충돌·밸런스 실험](play.md) | Play labs | 10 |
 | [첫 판부터 완성본까지](workshop.md) | Workshop | 10 |
 | [블록 코딩과 게임 데이터](block.md) | Block coding | 26 |

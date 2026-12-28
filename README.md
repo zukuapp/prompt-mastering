@@ -2,7 +2,9 @@
 
 **첫 요청부터 결과를 고치는 다음 문장까지.** 게임을 만들거나, 자료를 확인하거나, 여러 사람의 일을 정리할 때 복사해 쓸 수 있는 한국어 예시 모음입니다.
 
-[실습 27편](lessons.md) · [게임 요청 379개](cards/index.md) · [결과 평가법](guide.md) · [스킬 모음](https://github.com/zukuapp/zuku-agent-skills) · [ZUKU 플러그인](https://github.com/zukuapp/zuku-game-maker)
+[실습 28편](lessons.md) · [게임 요청 380개](cards/index.md) · [결과 평가법](guide.md) · [스킬 모음](https://github.com/zukuapp/zuku-agent-skills) · [ZUKU 플러그인](https://github.com/zukuapp/zuku-game-maker)
+
+새 실습 [게임 파일을 만들고 내가 받은 버전으로 확인하기](lessons/tools/game-cli.md)에서 별을 모으는 게임을 만들고 수정해 보세요.
 
 ## 1분 안에 시작하기
 
@@ -48,6 +50,6 @@ python3 prompt.py next play-measure-jumps
 
 ## How to use
 
-Open [the lessons](lessons.md) for worked examples in Korean or [the topic directory](cards/index.md) for 379 standalone requests. The optional Python tool prints text locally. No account, external package or subscription is required to browse this collection. Engine-specific examples assume a compatible environment.
+Open [the lessons](lessons.md) for worked examples in Korean or [the topic directory](cards/index.md) for 380 standalone requests. The optional Python tool prints text locally. No account, external package or subscription is required to browse this collection. Engine-specific examples assume a compatible environment.
 
 [출처와 이용 범위](NOTICE) · [Apache-2.0](LICENSE) · [기여 방법](CONTRIBUTING.md) · [릴리스 기록](CHANGELOG.md)

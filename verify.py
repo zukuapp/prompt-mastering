@@ -15,9 +15,9 @@ def require(test, what):
 
 
 def metadata(book):
-    require(book["source"] == "https://github.com/zukuapp/zuku-agent-skills/blob/v27.26122801/skills/",
+    require(book["source"] == "https://github.com/zukuapp/zuku-agent-skills/blob/v27.26122802/skills/",
             "Check the source release")
-    require(len(book["topics"]) == 22 and len(book["cards"]) == 379, "Unexpected inventory")
+    require(len(book["topics"]) == 22 and len(book["cards"]) == 380, "Unexpected inventory")
     ids = set()
     examples = set()
     for slug, card in book["cards"].items():
@@ -28,7 +28,7 @@ def metadata(book):
         examples.add(card["prompt"])
         require(card["prompt"] in prompt.assemble(book, slug), slug)
         ids.add(slug)
-    intro = ["# 실습 27편", "", "[시작하기](README.md) · [짧은 요청 379개](cards/index.md)", "",
+    intro = ["# 실습 28편", "", "[시작하기](README.md) · [짧은 요청 380개](cards/index.md)", "",
              "원하는 한 편을 열고 첫 요청만 먼저 보내세요. 결과를 확인한 다음 후속 요청을 골라 쓰세요.", ""]
     seen = set()
     for slug, family, body, path in prompt.lessons():
@@ -43,14 +43,14 @@ def metadata(book):
         if family not in intro:
             intro += [family, ""]
         intro.append("- [" + body.splitlines()[0][2:] + "](" + path + ")")
-    require(len(seen) == 27, "Missing workshop")
+    require(len(seen) == 28, "Missing workshop")
     for family in prompt.FOLDERS.values():
         i = intro.index(family)
         intro[i] = "## " + family
         intro.insert(i, "")
     yield "lessons.md", "\n".join(intro).replace("\n\n\n", "\n\n") + "\n"
-    index = ["# 바로 써 볼 게임 제작 요청 379개", "",
-             "[처음으로](../README.md) · [실습 27편](../lessons.md) · [좋은 요청을 판단하는 법](../guide.md)", "",
+    index = ["# 바로 써 볼 게임 제작 요청 380개", "",
+             "[처음으로](../README.md) · [실습 28편](../lessons.md) · [좋은 요청을 판단하는 법](../guide.md)", "",
              "각 제목 아래 첫 요청을 복사하세요. 실제 작업 자료는 공개해도 되는 작은 예시로 바꿔 넣으세요. "
              "각 페이지 첫머리에 결과를 확인할 질문과 다시 요청하는 문장이 있습니다.", "",
              "| 주제 | 분야 | 예시 |", "| --- | --- | ---: |"]
@@ -88,7 +88,7 @@ def main(refresh):
                 continue
             local = (p.parent / target.split("#")[0]).resolve()
             require(local.is_relative_to(ROOT) and local.is_file(), "Missing link " + target)
-    print("PASS 379 prompts, 22 topics, 27 workshops, JSON examples, indexes and local links")
+    print("PASS 380 prompts, 22 topics, 28 workshops, JSON examples, indexes and local links")
 
 
 if __name__ == "__main__":
