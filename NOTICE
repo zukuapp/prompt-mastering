@@ -1,0 +1,13 @@
+ZUKU Prompt Mastering
+Copyright 2026 ZUKU contributors
+
+The 379 example requests are adapted from the Korean prompts in
+ZUKU Agent Skills v27.26122801, published under Apache-2.0.
+https://github.com/zukuapp/zuku-agent-skills/releases/tag/v27.26122801
+
+The topic checks, follow-up prompts, practice texts and offline composition
+tool are authored for this edition. Engine and product names identify the
+respective tools and remain the property of their owners.
+
+Upstream topic selection and credits
+https://github.com/zukuapp/zuku-agent-skills/blob/v27.26122801/docs/credits.md
